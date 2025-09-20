@@ -98,4 +98,9 @@ You may have noticed that in the "Add xxxx" menus, there is a section regarding 
   - People (folder)
     - People Entities (journal)
 
+Here is the structure that was created from our steps earlier:
+
+<img width="291" height="256" alt="image" src="https://github.com/user-attachments/assets/bf610235-1548-468e-b107-e0fe287e20fa" />
+
+
 The intent is to provide a place for GMs to provide public (and private) information about an entity. It is, however, the sole responsibility of the GM to manage the permissions of the folders. 
