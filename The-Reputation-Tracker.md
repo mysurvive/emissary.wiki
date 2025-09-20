@@ -29,7 +29,7 @@ As the GM, we can open the controls for the faction by clicking within the color
 
 <img width="373" height="220" alt="image" src="https://github.com/user-attachments/assets/81b091db-27aa-41a3-871e-38981b7777ce" />
 
-You can read more about Faction entries within the Reputation Tracker here.
+You can read more about Faction entries within the Reputation Tracker [here](https://github.com/mysurvive/emissary/wiki/Faction-Entities).
 
 ## Interpersonal
 The Interpersonal tab works exactly the same as the Faction tab does (currently, subject to change in future releases).
@@ -43,7 +43,7 @@ I now have an entry for Geralt of Rivia in my Reputation Tracker.
 <img width="361" height="169" alt="image" src="https://github.com/user-attachments/assets/a92225ea-1162-430f-8330-07d5513f27ea" />
 
 
-You can read more about Interpersonal entries within the Reputation Tracker here.
+You can read more about Interpersonal entries within the Reputation Tracker [here](https://github.com/mysurvive/emissary/wiki/Faction-Entities).
 
 ## Notoriety
 The Notoriety tab works a little bit differently, as it tracks reputation between **an individual in the party** and **an entity**. However, we can start by creating an entity in the same way we did before, by clicking the Add Entity button.
