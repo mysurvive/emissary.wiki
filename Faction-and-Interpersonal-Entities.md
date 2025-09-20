@@ -1,4 +1,4 @@
-# The Anatomy of a Faction Entity
+# The Anatomy of a Faction/Interpersonal Entity
 
 <img width="388" height="217" alt="image" src="https://github.com/user-attachments/assets/0fbb05e6-6090-4f99-8f71-9fb69f831f16" />
 
